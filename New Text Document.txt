@@ -1,0 +1,4 @@
+This document contains dummy data created exclusively for authorized endpoint security and data leakage prevention testing. The information included in this file is entirely fictional and does not contain any actual customer details, employee records, financial information, personal information, or confidential business data.
+The purpose of this document is to verify the effectiveness of existing information security controls, including email restrictions, external file uploads, removable storage access, and data transfer monitoring.
+This document is intended solely for internal audit testing purposes. It has no commercial or operational value and may be safely deleted once the testing activities have been successfully completed.
+ 
